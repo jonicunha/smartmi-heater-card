@@ -1,0 +1,1 @@
+# smartmi-heater-card
